@@ -5,7 +5,7 @@
     background-color: rgb(15, 65, 5);
     color: rgb(255, 255, 255);
     box-sizing: border-box;
-    font: 
+    
 }
 
 /* ---------------------------------------------------------------------------------------------------------------------------------- */
@@ -13,6 +13,7 @@
 
 .containerhead {
     margin: 3%;
+    
 }
 
 
@@ -41,13 +42,22 @@ button {
     color: rgb(255, 255, 255);
     border: none;
     padding: 2%;
+    cursor: pointer;
 }
 
 
 
 /* ---------------------------------------------------------------------------------------------------------------------------------- */
 
+/* sektion "Naturen väntar i Norrgläntan" */
+.container2 {
+    padding: 1% 4% 4%;
+}
 
+/* sektion "Nära till naturen" */
+.container3 {
+    padding: 1% 4% 4%;
+}
 
 /* sektion "Upplev Norrgläntan" */
 .container4 {
@@ -78,6 +88,7 @@ button {
 footer {
     background-color: rgb(56, 89, 49);
     padding: 8%;
+    
 }
 
 
