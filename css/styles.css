@@ -39,6 +39,7 @@ button {
     padding: 4%;
     cursor: pointer;
     max-width:fit-content;
+    max-height: fit-content;
 }
 
 /* ---------------------------------------------------------------------------------------------------------------------------------- */
@@ -70,6 +71,10 @@ button {
     padding: 4%;
 }
 
+    .item2 {
+        padding: 5% 0%;
+    }
+
 /* ---------------------------------------------------------------------------------------------------------------------------------- */
 
 footer {
@@ -89,13 +94,14 @@ footer {
         display: grid;
         grid-template-columns: auto;
     }   
-    
+
     .container4 {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
     }
         .headline {
-            grid-column: 1/4
+            grid-column: 1/4;
+            
         }
         .item 1 {
             grid-column: 1/2;
@@ -120,6 +126,21 @@ footer {
             grid-column: 3/4;
             grid-row: 2/3;
             padding: 12%;
+        }
+    
+    .footer {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 100px 100px;
+    }
+        .footlogo {
+            grid-column: 1/2;
+        }
+        .contact {
+            grid-column: 2/3;
+        }
+        .links {
+            grid-column: 3/4;
         }
 }
 
