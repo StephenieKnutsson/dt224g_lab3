@@ -139,6 +139,11 @@ button {
             grid-column: 4/5;
         }
     
+    .headtitle {
+        font-size: 2.3rem;
+        margin: 8%;
+    }
+    
     .hero {
         display: grid;
         grid-template-columns: repeat(5, 1fr);
