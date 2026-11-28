@@ -7,6 +7,10 @@
     
     <title>Norrgläntan</title>
     <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gotu&display=swap" rel="stylesheet">
 </head>
 
 
@@ -15,18 +19,15 @@
     <main>
 
         <!-- DIV CLASS måste ligga under HEADER för att kunna styra HEADER i CSS --> 
-            <header class="header">
-                <div class="container">
+            <header>
+                <div class="containerhead">
                 
-                    <div>
-                        <img class="logo" src="images/logotyp_vit.png" alt="Logga föreställande en vindlande stig som leder förbi en gran upp till ett berg" width="200px">
-                    </div>
-
-                    <div>
+                    <div class="logo">
+                        <img class="logo" src="images/logotyp_vit.png" alt="Logga föreställande en vindlande stig som leder förbi en gran upp till ett berg" width="150px">
                         <h1>Norrgläntan</h1>
                     </div>
                     
-                    <div>
+                    <div class="navigation">
                         <nav>
                             <ul>
                                 <li><a href="#">Upptäck</a></li>
@@ -44,12 +45,12 @@
 <!-- DEL 2: HERO -->  
         <!-- DIV CLASS måste ligga under SECTION för att kunna styra SECTION i CSS --> 
         <section>
-            <div class="container">
-                <div>
-                    <img src="images/hero.jpg" alt="Naturskön bild över en sjö i en granskog vid solnedgång/soluppgång" width="100%">
-                </div>
+                
+            <img src="images/hero.jpg" alt="Naturskön bild över en sjö i en granskog vid solnedgång/soluppgång" width="100%">
 
-                <div>
+            <div class="container2">
+                
+                <div class="item">
                     <h2>Naturen väntar i Norrgläntan</h2>
                         <p>
                         Upptäck vidsträckta skogar, stilla sjöar 
@@ -58,11 +59,12 @@
                         </p>
                 </div>
 
-                <div>
+                <div class="button item">
                     <button type="submit"><a href="#"></a>Upptäck Norrgläntan</button>
                 </div>
 
             </div>
+
         </section>
 
 
@@ -99,13 +101,15 @@
         <section>
             <div class="container4">
             
-                <div>
+                <div class="headline">
                     <h2>Upplev Norrgläntan</h2>
                 </div>
 
-                <div>
-                    <h3>Vandra</h3>
+                <div class="puff1">
                     <img src="images/vandra.jpg" alt="En vandringsled som leder genom en lummig tallskog" width="100%">
+                    
+                    <h3>Vandra</h3>
+        
                     <p>
                         Följ leder genom skog och över öppna höjder. 
                         Här finns vandringar för både korta 
@@ -113,9 +117,11 @@
                     </p>
                 </div>
                     
-                <div>
-                    <h3>Paddla</h3>
+                <div class="puff2">
                     <img src="images/paddla.jpg" alt="En kvinna som paddlar kajak i en av Norrgläntans sjöar" width="100%">
+
+                    <h3>Paddla</h3>
+
                     <p>
                         Ta dig ut på Norrgläntans sjöar och upptäck 
                         landskapet från vattnet. Hitta din egen vik 
@@ -124,9 +130,11 @@
                     </p>
                 </div>
                 
-                <div>
-                    <h3>Upptäck</h3>
+                <div class="puff3">
                     <img src="images/upptack.jpg" alt="En man, högst upp på en bergskulle, som blickar ut över dalen vid solnedgång/soluppgång" width="100%">
+                    
+                    <h3>Upptäck</h3>
+
                     <p>
                         Ibland är det bästa äventyret det som inte är 
                         planerat. Utforska skogar och utsiktsplatser 
@@ -142,9 +150,9 @@
 <!-- DEL 5: AVSLUTANDE SEKTION -->
         <!-- DIV CLASS måste ligga under SECTION för att kunna styra SECTION i CSS --> 
         <section>
-            <div class="container">
+            <div class="container5">
                 
-                <div>
+                <div class="item1">
                     <h3>Planera ditt besök</h3>
                         <p>Norrgläntan har något att erbjuda under hela året. 
                             Här hittar du boenden nära naturen och bra 
@@ -153,7 +161,7 @@
                         </p>
                 </div>
 
-                <div>
+                <div class="item2">
                     <button type="submit"><a href="#"></a>Planera ditt besök</button>
                 </div>
 
@@ -164,19 +172,16 @@
 
         <footer>
             <!-- FLEX-BOX container -->
-            <div class="container">
-                <div>
+            <div class="footer">
+                <div class="footlogo">
                     <img src="images/logotyp_vit.png" alt="Logga föreställande en vindlande stig som leder förbi en gran upp till ett berg" width="100px">
                     <h4>Norrgläntan</h4>
-                </div>
-
-                <div>
                     <p><em>Naturupplevelser året runt</em></p>
                 </div>
 
-                <div>    
-                    <h4>Kontakt</h4>
-                    
+                <div class="contact">    
+                    <h5>Kontakt</h5>
+            
                     <p>
                         <a href="#">info@norrglantan.example</a>
                     </p>
@@ -185,14 +190,14 @@
                     </p>
                 </div>
 
-                <div>
+                <div class="links">
                     <h5>Länkar</h5>
-                    <p>
-                        <a href="#">Upptäck</a>
-                        <a href="#">Aktiviteter</a>
-                        <a href="#">Boende</a>
-                        <a href="#">Hitta hit</a>
-                    </p>
+                    <ul>
+                        <li><a href="#">Upptäck</a></li>
+                        <li><a href="#">Aktiviteter</a></li>
+                        <li><a href="#">Boende</a></li>
+                        <li><a href="#">Hitta hit</a></li>
+                    </ul>
                 </div>
 
             </div>
