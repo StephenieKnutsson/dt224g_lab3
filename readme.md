@@ -11,4 +11,4 @@ Fokus har legat på uppgiftens huvudsakliga syften, vilka är följande:
 
 ## Publicerad webbplats
 
-Se gärna det publicerade resultatet av uppgiften [här](LÄNK)! 
+Se gärna det publicerade resultatet av uppgiften [här](https://lab3-dt224g.netlify.app)! 
